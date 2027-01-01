@@ -1,6 +1,13 @@
 package si.jakobkreft.aftergleam.ui
 
 import android.content.Intent
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.Animatable
 import android.net.Uri
 import android.webkit.WebResourceRequest
 import android.webkit.WebView
@@ -54,19 +61,27 @@ private fun explainUrl(text: String, title: String): String {
     return "https://www.google.com/search?udm=50&hl=en&q=" + URLEncoder.encode(prompt, "UTF-8")
 }
 
-/**
- * Google AI Mode in the lower part of the screen, with the paper still in sight above it.
- * The same approach as the gloss screen in SlowReader.
- */
+/** Google AI Mode in a small window that floats over the paper. */
 @Composable
 fun AiPanel(text: String, title: String, onClose: () -> Unit, modifier: Modifier = Modifier) {
     val context = LocalContext.current
     val url = explainUrl(text, title)
     BackHandler { onClose() }
+    val pop = remember { Animatable(0f) }
+    LaunchedEffect(Unit) { pop.animateTo(1f, spring(dampingRatio = 0.75f, stiffness = Spring.StiffnessMediumLow)) }
     Surface(
-        modifier.fillMaxWidth().fillMaxHeight(0.62f),
-        shape = RoundedCornerShape(topStart = 20.dp, topEnd = 20.dp),
-        shadowElevation = 12.dp,
+        modifier
+            .padding(start = 24.dp, end = 24.dp, bottom = 32.dp)
+            .fillMaxWidth()
+            .fillMaxHeight(0.46f)
+            .graphicsLayer {
+                scaleX = 0.8f + 0.2f * pop.value
+                scaleY = 0.8f + 0.2f * pop.value
+                alpha = pop.value.coerceIn(0f, 1f)
+            },
+        shape = RoundedCornerShape(20.dp),
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+        shadowElevation = 16.dp,
     ) {
         Column {
             Row(

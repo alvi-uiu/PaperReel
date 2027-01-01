@@ -20,7 +20,7 @@ Free to use, with no account, ads or paid API.
 - **Key figure:** the first figure of an arXiv paper, when an HTML version is available.
 - **Short summary:** problem, method and result sentences, quoted from the abstract.
 - **Built-in reader:** PDF download, offline reading, in-document search, and a reflowed view for arXiv papers.
-- **Explain:** select a passage to have Google AI Mode explain it in a panel over the page.
+- **Explain:** select a passage to have Google AI Mode explain it in a small floating window over the page.
 - **Highlights:** marked passages stay on the page.
 - **Likes and bookmarks:** double-tap or tap to like, and save papers for later.
 - **Discovery:** Explore, Popular, search and keyword alerts.
