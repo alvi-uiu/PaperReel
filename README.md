@@ -1,6 +1,6 @@
 # PaperReel
 
-**Research, one swipe at a time.** An Android app that presents new research papers as a full-screen feed, with the key figure, a short summary and the PDF one tap away.
+**TikTok for research papers.** Swipe, see the key figure, read the PDF, and get hard lines explained.
 
 https://github.com/user-attachments/assets/47a4673e-45bf-4f23-b1f0-1f366aebf4c5
 
