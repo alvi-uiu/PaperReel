@@ -61,6 +61,6 @@ The app is built on [Aftergleam](https://github.com/jakobkreft/Aftergleam) by Ja
 
 ## License
 
-The app is [GPL-3.0-or-later](LICENSE), modified from Aftergleam in January 2027. The new PaperReel files are also available under [MIT](LICENSE-MIT).
+[GPL-3.0-or-later](LICENSE). Modified from Aftergleam in January 2027.
 
 See [third-party notices](THIRD_PARTY_NOTICES.md).

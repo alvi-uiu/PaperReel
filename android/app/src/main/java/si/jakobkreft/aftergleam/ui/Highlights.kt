@@ -1,6 +1,3 @@
-// SPDX-License-Identifier: MIT
-// Copyright (c) 2027 Riasad Alvi
-
 package si.jakobkreft.aftergleam.ui
 
 import android.content.Context
