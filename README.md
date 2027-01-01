@@ -4,6 +4,10 @@
 
 <!-- Demo video goes here -->
 
+https://github.com/user-attachments/assets/47a4673e-45bf-4f23-b1f0-1f366aebf4c5
+
+
+
 No account, no ads, no paid API.
 
 ## Features
