@@ -73,7 +73,7 @@ fun AiPanel(text: String, title: String, onClose: () -> Unit, modifier: Modifier
         modifier
             .padding(start = 24.dp, end = 24.dp, bottom = 32.dp)
             .fillMaxWidth()
-            .fillMaxHeight(0.46f)
+            .fillMaxHeight(0.65f)
             .graphicsLayer {
                 scaleX = 0.8f + 0.2f * pop.value
                 scaleY = 0.8f + 0.2f * pop.value
