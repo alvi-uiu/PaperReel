@@ -6,6 +6,10 @@ https://github.com/user-attachments/assets/47a4673e-45bf-4f23-b1f0-1f366aebf4c5
 
 Free to use, with no account, ads or paid API.
 
+## Download
+
+[PaperReel.apk](https://github.com/alvi-uiu/PaperReel/raw/main/PaperReel.apk) (Android 8.0 or newer, about 2 MB)
+
 ## Features
 
 - **Swipe feed:** one paper per screen, ranked on the device, with the reason for each pick.
@@ -57,4 +61,6 @@ The app is built on [Aftergleam](https://github.com/jakobkreft/Aftergleam) by Ja
 
 ## License
 
-[GPL-3.0-or-later](LICENSE). Modified from Aftergleam in January 2027. See [third-party notices](THIRD_PARTY_NOTICES.md).
+The app is [GPL-3.0-or-later](LICENSE), modified from Aftergleam in January 2027. The new PaperReel files are also available under [MIT](LICENSE-MIT).
+
+See [third-party notices](THIRD_PARTY_NOTICES.md).
