@@ -57,7 +57,7 @@ Likes, saves, highlights and reading history stay on the device. Explain sends t
 
 ## Credits
 
-The app is built on [Aftergleam](https://github.com/jakobkreft/Aftergleam) by Jakob Kreft and contributors, and the summary rules come from PaperScroll by Kunyu Yang.
+[Aftergleam](https://github.com/jakobkreft/Aftergleam) by Jakob Kreft, PaperScroll by Kunyu Yang.
 
 ## License
 
