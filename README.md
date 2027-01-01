@@ -1,6 +1,10 @@
 # PaperReel
 
-**TikTok for research papers.** Swipe, see the key figure, read the PDF, and get hard lines explained.
+**TikTok for research papers.**
+
+Keeping up with new papers felt like a chore, so I made reading them feel like scrolling a feed. One paper per swipe, figure first, PDF in the app. Stuck on a line? Tap Explain.
+
+No LLM writes the summaries: the app picks sentences from the abstract, so nothing is made up.
 
 https://github.com/user-attachments/assets/47a4673e-45bf-4f23-b1f0-1f366aebf4c5
 
