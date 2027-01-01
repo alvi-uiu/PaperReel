@@ -61,6 +61,6 @@ Likes, saves, highlights and reading history stay on the device. Explain sends t
 
 ## License
 
-[GPL-3.0-or-later](LICENSE). Modified from Aftergleam in January 2027.
+[GPL-3.0-or-later](LICENSE).
 
 See [third-party notices](THIRD_PARTY_NOTICES.md).

@@ -1,5 +1,9 @@
 # Third-party notices
 
+## Aftergleam
+
+PaperReel is a version of [Aftergleam](https://github.com/jakobkreft/Aftergleam) by Jakob Kreft, modified in January 2027 and distributed under GPL-3.0-or-later.
+
 ## PaperScroll
 
 `data/Glance.kt` is a shortened Kotlin port of `glance.py` from PaperScroll.
