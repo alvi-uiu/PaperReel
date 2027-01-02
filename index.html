@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PaperReel: TikTok for research papers</title>
+<meta name="description" content="A free, open-source Android app that shows new research papers as a swipe feed.">
+<style>
+body{margin:0;background:#000;color:#eee;font:17px/1.6 system-ui,sans-serif;text-align:center}
+main{max-width:860px;margin:auto;padding:48px 20px}
+h1{font-size:2.6rem;margin:0}
+.tag{font-size:1.35rem;margin:4px 0 24px}
+p{max-width:560px;margin:16px auto;color:#bbb}
+.btn{display:inline-block;margin:8px 6px;padding:12px 26px;border-radius:999px;background:#fff;color:#000;text-decoration:none;font-weight:600}
+.btn.alt{background:#222;color:#fff}
+video{width:min(360px,100%);border:1px solid #333;border-radius:20px;margin:32px 0}
+.shots{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.shots img{width:min(250px,100%);height:auto;border-radius:18px}
+footer{margin-top:48px;font-size:.85rem;color:#777}
+footer a{color:#999}
+</style>
+</head>
+<body>
+<main>
+<h1>PaperReel</h1>
+<div class="tag">TikTok for research papers.</div>
+<a class="btn" href="https://github.com/alvi-uiu/PaperReel/releases/latest/download/PaperReel.apk">Download APK</a>
+<a class="btn alt" href="https://github.com/alvi-uiu/PaperReel">Source code</a>
+<p>Keeping up with new papers felt like a chore, so I made reading them feel like scrolling a feed. One paper per swipe, figure first, PDF in the app. Stuck on a line? Tap Explain.</p>
+<p>No LLM writes the summaries: the app picks sentences from the abstract, so nothing is made up.</p>
+<video src="demo.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video>
+<div class="shots">
+<img src="shot1.jpg" width="540" height="1200" alt="A paper in the feed with its key figure and summary">
+<img src="shot2.jpg" width="540" height="1200" alt="A paper in the feed with a 3D plot">
+<img src="shot3.jpg" width="540" height="1200" alt="The PDF reader with a selected sentence and the Explain button">
+</div>
+<p>Free, with no account, ads or paid API. Android 8.0 or newer.</p>
+<footer>© Riasad Alvi · <a href="https://github.com/alvi-uiu/PaperReel/blob/main/LICENSE">GPL-3.0-or-later</a></footer>
+</main>
+</body>
+</html>
