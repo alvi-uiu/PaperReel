@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/ac3bd8d9-cc11-4f62-914b-cfb0b30b31cc
 
 Free to use, with no account, ads or paid API.
 
-[Website](https://alvi-uiu.github.io/PaperReel/)
+👉 **[Website](https://alvi-uiu.github.io/PaperReel/)**
 
 ## Download
 
