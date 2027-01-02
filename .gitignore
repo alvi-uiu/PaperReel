@@ -15,5 +15,4 @@ android/.idea/
 *.keystore
 keystore.properties
 *.apk
-!/PaperReel.apk
 *.aab

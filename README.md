@@ -14,9 +14,11 @@ https://github.com/user-attachments/assets/ac3bd8d9-cc11-4f62-914b-cfb0b30b31cc
 
 Free to use, with no account, ads or paid API.
 
+[Website](https://alvi-uiu.github.io/PaperReel/)
+
 ## Download
 
-[PaperReel.apk](https://github.com/alvi-uiu/PaperReel/raw/main/PaperReel.apk) (Android 8.0 or newer, about 2 MB)
+[PaperReel.apk](https://github.com/alvi-uiu/PaperReel/releases/latest/download/PaperReel.apk) (Android 8.0 or newer, about 2 MB). All versions are on the [Releases](https://github.com/alvi-uiu/PaperReel/releases) page.
 
 ## Features
 
